@@ -1,6 +1,6 @@
 # gcp-genai-security-project
 
-> Side-by-side GCP GenAI deployments: insecure vs. remediated — a practical security comparison
+> Side-by-side GCP GenAI deployments: insecure vs. remediated: a practical security comparison
 
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-purple?logo=terraform)
 ![GCP](https://img.shields.io/badge/GCP-google_5.x-red?logo=googlecloud)
@@ -11,7 +11,7 @@
 
 ## Overview
 
-An educational security project that deploys the **same GenAI application twice on GCP** — once with common security misconfigurations, once with production-grade hardening. The two deployments are kept structurally identical so differences are immediately visible, making this a practical reference for anyone securing GenAI workloads on GCP.
+An educational security project that deploys the **same GenAI application twice on GCP**: once with common security misconfigurations, once with production-grade hardening. The two deployments are kept structurally identical so differences are immediately visible, making this a practical reference for anyone securing GenAI workloads on GCP.
 
 The pattern reflects real-world scenarios where GenAI features are shipped quickly and security is bolted on later. This project shows what "bolted on later" should actually look like.
 
@@ -111,15 +111,15 @@ terraform apply -var="gcp_project_id=YOUR_PROJECT"
 
 ## Key Lessons
 
-1. **Default service accounts are dangerous** — they carry broad permissions inherited from the project
-2. **Secret Manager ≠ secure by default** — you must explicitly bind `secretAccessor` to the right identity
-3. **Workload Identity over service account keys** — eliminates long-lived credential files entirely
-4. **Network default-deny** — GCP allows all internal traffic by default; explicitly deny and selectively allow
-5. **Cloud Run identity matters** — the service identity determines what GCP APIs the container can call
+1. **Default service accounts are dangerous**: they carry broad permissions inherited from the project
+2. **Secret Manager ≠ secure by default**: you must explicitly bind `secretAccessor` to the right identity
+3. **Workload Identity over service account keys**: eliminates long-lived credential files entirely
+4. **Network default-deny**: GCP allows all internal traffic by default; explicitly deny and selectively allow
+5. **Cloud Run identity matters**: the service identity determines what GCP APIs the container can call
 
 ---
 
 ## Author
 
-**Ash Clements** — Sr. Principal Security Consultant | Cloud & AI Security
+**Ash Clements**, Sr. Professional Services Consultant, SASE, Palo Alto Networks
 [github.com/BadAsh99](https://github.com/BadAsh99)
