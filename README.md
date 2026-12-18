@@ -121,5 +121,5 @@ terraform apply -var="gcp_project_id=YOUR_PROJECT"
 
 ## Author
 
-**Ash Clements**, Sr. Professional Services Consultant, SASE, Palo Alto Networks
+**Ash Clements**, Sr. Professional Services Consultant, Palo Alto Networks
 [github.com/BadAsh99](https://github.com/BadAsh99)
